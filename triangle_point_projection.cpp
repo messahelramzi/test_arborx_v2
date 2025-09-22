@@ -88,5 +88,11 @@ int main(int argc, char *argv[])
    std::cout << "values(0) = " << values_h(0)[0] << " " << values_h(0)[1] << " " << values_h(0)[2] << std::endl;
    std::cout << "values(1) = " << values_h(1)[0] << " " << values_h(1)[1] << " " << values_h(1)[3] << std::endl;
 
+   //===== Outputs
+   // values.extent(0) = 2
+   // offsets.extent(0) = 3
+   // values(0) = 0 0 0
+   // values(1) = 1.5 0.75 0
+
   return 0;
 }
